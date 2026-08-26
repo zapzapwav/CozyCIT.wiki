@@ -63,6 +63,21 @@ With the regular pack present, `embedded` is a large number and `unresolved` is 
 
 A handful of unresolved references is normal; some packs reference texture names that don't exist in their own files.
 
+## On a server, blocks vanish the instant I place them
+
+The server has no packs, so it registered zero furniture blocks — it rejects every placement and the client rolls it back. The server log will contain:
+
+```
+[CIT] resourcepacks directory not found: <path>
+[CIT] no supported CIT pack installed - furniture disabled
+```
+
+Fix: put the pack zips in a `resourcepacks` folder at the **server** root and restart. Full layout and steps: **[[Multiplayer]]**.
+
+Common cause on hosted servers (Exaroton, Aternos, Apex...): the packs were added through the panel's **"resource pack" option**. That's Minecraft's push-to-players feature — a different system the mod can't see. The packs must be files in the folder.
+
+A flood of server-log errors like `Couldn't parse element mizunodeco:blocks/...` is the same problem (loot data for blocks that never got registered) and disappears with the fix.
+
 ## The game crashes on startup
 
 Check the crash report for the first `Caused by` line.
