@@ -38,7 +38,7 @@ The packs must be actual `.zip` files inside a folder named exactly `resourcepac
 
 ## Setup steps
 
-1. Install the mod on the server (NeoForge, or Fabric + Fabric API).
+1. Install the mod on the server — the same loader and Minecraft version as your clients (NeoForge or Fabric + Fabric API on 1.21.1, or Forge on 1.20.1).
 2. Create the `resourcepacks` folder at the server root and upload the pack zips into it.
 3. Restart the server — packs are read once, at startup.
 4. Verify in the server log. Success looks like:
@@ -74,4 +74,4 @@ Pick one pack set for the server, distribute the exact same files to every playe
 
 ## Verified
 
-Tested on a dedicated server with all five supported packs: 1,956 blocks registered, placement, storage, shelf displays and rotation all working in multiplayer. The "server without packs" failure mode (blocks vanish on placement) was reproduced and confirmed fixed by exactly the steps above.
+Tested on a dedicated server with the five packs supported at the time (1.1.0): 1,956 blocks registered, placement, storage, shelf displays and rotation all working in multiplayer. The "server without packs" failure mode (blocks vanish on placement) was reproduced and confirmed fixed by exactly the steps above. Your own numbers will differ with a different pack set — what matters is that the server's line matches your clients'.

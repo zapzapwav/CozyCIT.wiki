@@ -66,6 +66,10 @@ All 150 shop signs accept **iron brackets and frame decorations** — right-clic
 
 The mod's own item frames mount on **walls, floors and ceilings**. Put any item in, then right-click to rotate it.
 
+## Mushroom charts (Erstwhile)
+
+Hang a **mushroom chart** on a wall, then right-click it holding one of the **11 picture frames** to mount the frame over the chart. Right-click with a different frame to swap it; **sneak + right-click** takes the frame back off. Breaking the chart drops the frame too.
+
 ## Everything else
 
 - **Shutters** fold open and closed with a right-click.

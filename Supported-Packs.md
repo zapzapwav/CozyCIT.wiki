@@ -6,13 +6,14 @@ Always download from the official pages below. Re-upload sites host outdated and
 
 | Pack | Author | Official page | Adds |
 |---|---|---|---|
-| **Mizuno's 16 Craft** (CIT + regular) | Mizuno | [mizunomcmemo.blogspot.com](https://mizunomcmemo.blogspot.com/) | The core set — kitchens, plants, lamps, shop signs, beds and much more (820+ blocks). **Required**; see [[Installation]] |
+| **Mizuno's 16 Craft** (CIT + regular) | Mizuno | [mizunomcmemo.blogspot.com](https://mizunomcmemo.blogspot.com/) | The core set — kitchens, plants, lamps, shop signs, beds and much more (810+ blocks). **Required**; see [[Installation]] |
 | **Hananacraft** | HanaTheBanana | [Planet Minecraft](https://www.planetminecraft.com/texture-pack/hananacraft-v1-0/) · [site](https://0linghana0.wixsite.com/hanathebanana/minecraft) | Connecting sofas with corner pieces, retro TVs, shelves, cabinets |
 | **Heritage CIT** | HanaTheBanana | [Planet Minecraft](https://www.planetminecraft.com/texture-pack/heritage-cit/) | Folding screens, stackable wall half-drawers, standing mirrors, connecting long tables |
 | **Moondrop CIT** | ikuyuk | [carrd](https://moondropcit-java.carrd.co/) · [Planet Minecraft](https://www.planetminecraft.com/texture-pack/moondrop-cit-v-1/) | Kitchen and bakery clutter, jam baskets, fillable sinks |
 | **maeflowers' CIT Pack** | maeflowers | [site](https://maeflowersmc.wixsite.com/minecraft) · [Planet Minecraft](https://www.planetminecraft.com/texture-pack/maeflowers-cit-pack/) | The bathroom — showers, towel racks with 32 hangable towels, TP holders, fridges |
+| **Erstwhile CIT** | KaoMC | [carrd](https://erstwhilemc.carrd.co/) · [Planet Minecraft](https://www.planetminecraft.com/texture-pack/erstwhile-cit/) | Wall drawers, mushroom charts with mountable picture frames, three-block lantern towers and posts, hanging jars, paper lamps, flower jars, flowerbeds |
 
-With all five installed you get **1,950+ blocks**.
+With all six installed you get **2,100+ blocks**.
 
 ## Pack versions
 
