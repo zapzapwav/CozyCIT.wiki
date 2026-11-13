@@ -77,6 +77,12 @@ Hang a **mushroom chart** on a wall, then right-click it holding one of the **11
 - **Toilet-paper holders** mount flush against a wall, with the roll facing out into the room.
 - **Standing mirrors** and **folding screens** (Heritage) are placed like ordinary blocks; mirrors face the way you're standing.
 
+## Blankets (Marcraft)
+
+Use a **blanket** on a bed and it lays itself over the mattress rather than landing on top of the bed as a separate block. It works on a bare vanilla bed and on a bed that already wears a Mizuno deco frame, and you can add either one first — putting a frame on a blanketed bed keeps the blanket.
+
+**Sneak + right-click with an empty hand** takes the blanket back off. Breaking the bed frame drops it too. You can still place a blanket on the floor as a rug.
+
 ## Removing furniture
 
 Everything breaks by hand and drops itself. Blocks that hold something else — cloth-covered tables, stacked drawers, decorated signs, deco beds — return both parts.

@@ -12,8 +12,9 @@ Always download from the official pages below. Re-upload sites host outdated and
 | **Moondrop CIT** | ikuyuk | [carrd](https://moondropcit-java.carrd.co/) · [Planet Minecraft](https://www.planetminecraft.com/texture-pack/moondrop-cit-v-1/) | Kitchen and bakery clutter, jam baskets, fillable sinks |
 | **maeflowers' CIT Pack** | maeflowers | [site](https://maeflowersmc.wixsite.com/minecraft) · [Planet Minecraft](https://www.planetminecraft.com/texture-pack/maeflowers-cit-pack/) | The bathroom — showers, towel racks with 32 hangable towels, TP holders, fridges |
 | **Erstwhile CIT** | KaoMC | [carrd](https://erstwhilemc.carrd.co/) · [Planet Minecraft](https://www.planetminecraft.com/texture-pack/erstwhile-cit/) | Wall drawers, mushroom charts with mountable picture frames, three-block lantern towers and posts, hanging jars, paper lamps, flower jars, flowerbeds |
+| **Marcraft CIT** | marmc | [Planet Minecraft](https://www.planetminecraft.com/texture-pack/marcraft-cit-v1-0-5699924/) | Blankets in 16 colours that lay themselves over a bed, dressers, daybeds, desks, side tables, tray racks, curtains, wall mirrors |
 
-With all six installed you get **2,100+ blocks**.
+With all seven installed you get **2,190+ blocks**.
 
 ## Pack versions
 
