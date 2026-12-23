@@ -13,8 +13,13 @@ Always download from the official pages below. Re-upload sites host outdated and
 | **maeflowers' CIT Pack** | maeflowers | [site](https://maeflowersmc.wixsite.com/minecraft) · [Planet Minecraft](https://www.planetminecraft.com/texture-pack/maeflowers-cit-pack/) | The bathroom — showers, towel racks with 32 hangable towels, TP holders, fridges |
 | **Erstwhile CIT** | KaoMC | [carrd](https://erstwhilemc.carrd.co/) · [Planet Minecraft](https://www.planetminecraft.com/texture-pack/erstwhile-cit/) | Wall drawers, mushroom charts with mountable picture frames, three-block lantern towers and posts, hanging jars, paper lamps, flower jars, flowerbeds |
 | **Marcraft CIT** | marmc | [Planet Minecraft](https://www.planetminecraft.com/texture-pack/marcraft-cit-v1-0-5699924/) | Blankets in 16 colours that lay themselves over a bed, dressers, daybeds, desks, side tables, tray racks, curtains, wall mirrors |
+| **Ferncraft** | fernview | [carrd](https://ferncraft.carrd.co/) | An artist's studio: easels, canvases and palettes, stools and chairs in six woods, work tables, ladders, baskets and a teddy bear or two |
+| **Fresh CIT** | FreshLX | [CurseForge](https://www.curseforge.com/minecraft/texture-packs/fresh-cit) | Sofas that connect and turn corners, tree branches and roots for your logs, ceiling fans, an old camera, a rotisserie, braces and railings |
+| **PGB's Granny's Corner** | pinkgummi | [Planet Minecraft](https://www.planetminecraft.com/texture-pack/pgb-s-granny-s-corner-cit-pack/) | 102 blankets for single and double beds, rocking chairs, embroidery hoops, a sewing table, yarn baskets and wall sweaters |
+| **PGB's Garden Breeze** | pinkgummi | [Planet Minecraft](https://www.planetminecraft.com/texture-pack/pbg-s-garden-breeze-cit-pack/) | Planters and window boxes, wisteria and vines, bicycles, porch swings, garden chairs, lanterns, and string lights that wrap a block, log or fence post |
+| **Bay CITs** | JcAc101 | [Planet Minecraft](https://www.planetminecraft.com/texture-pack/bay-window-cits/) | Bay windows and window seats, roll-top desks, a clawfoot tub, stoves, a farmhouse sink and pendant lights |
 
-With all seven installed you get **2,190+ blocks**.
+With all twelve installed you get **3,100+ blocks**.
 
 ## Pack versions
 

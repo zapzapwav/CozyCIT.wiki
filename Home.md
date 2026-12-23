@@ -18,7 +18,7 @@ Adding a pack while the game is running does nothing — the mod reads packs onc
 |---|---|
 | **[[Installation]]** | Step by step, including CurseForge / Prism / vanilla launcher paths |
 | **[[Furniture Guide]]** | How each kind of furniture actually works — most of it is not obvious |
-| **[[Supported Packs]]** | The seven packs, what each one adds, official download links |
+| **[[Supported Packs]]** | The twelve packs, what each one adds, official download links |
 | **[[Multiplayer]]** | Server setup |
 | **[[Troubleshooting]]** | "No furniture appears", missing textures, crashes |
 

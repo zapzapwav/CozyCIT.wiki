@@ -26,6 +26,8 @@ Right-click a sofa or chair to **sit on it**. Sofas connect to their neighbours 
 
 One item covers **both forms**: place it on the floor for the standing lamp, or against a wall for the wall-mounted version. String lights work the same way from walls or ceilings.
 
+**Wrap-around string lights** (Garden Breeze) — right-click a block, a log or a fence post and the lights wrap around it. Pendant lights, floor lamps and lanterns from the newer packs are always on.
+
 ## Sinks and water
 
 Right-click a sink with a **water bucket** to fill it. Sinks hold **three levels** — click again with another bucket to raise the water. Right-click with an **empty bucket** to scoop a level back out and get your water bucket back.
@@ -56,6 +58,8 @@ One potted-plant item gives you **three different forms** depending on where you
 | A wall | Wall-mounted basket |
 | The underside of a block | Hanging basket |
 
+Garden Breeze planters turn into **window boxes** on a wall, and its hanging pots go on **walls and ceilings**.
+
 Flower hedges and gift bushes **drape over existing blocks**, including leaves, so you can dress up an existing hedge without rebuilding it.
 
 ## Village shop signs
@@ -82,6 +86,12 @@ Hang a **mushroom chart** on a wall, then right-click it holding one of the **11
 Use a **blanket** on a bed and it lays itself over the mattress rather than landing on top of the bed as a separate block. It works on a bare vanilla bed and on a bed that already wears a Mizuno deco frame, and you can add either one first — putting a frame on a blanketed bed keeps the blanket.
 
 **Sneak + right-click with an empty hand** takes the blanket back off. Breaking the bed frame drops it too. You can still place a blanket on the floor as a rug.
+
+## Blankets (Granny's Corner)
+
+Right-click a **vanilla bed** with one and it covers the bed; you can still sleep in it. **Double blankets** cover two beds standing side by side. Break the blanket to take it off, and if the bed goes, the blanket drops too.
+
+These can't share a bed with a Mizuno deco frame or a Marcraft blanket.
 
 ## Removing furniture
 
