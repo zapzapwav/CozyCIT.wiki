@@ -16,9 +16,15 @@ Drawers, cabinets, cupboards, wardrobes and fridges open a **27-slot inventory**
 
 **Stacking half-drawers** (Heritage) — place one and you get the upper drawer. Right-click it with **another copy of the same item** and the lower drawer stacks into the *same block space*, exactly like slabs. Breaking a doubled drawer gives both items back. Both halves share one 27-slot inventory.
 
+**Shelves** — right-click a compartment with a block to put it on display there. **Sneak + right-click with an empty hand** takes it back out. Ferncraft's cupboard and three-tier shelf have six compartments each.
+
 ## Seating
 
 Right-click a sofa or chair to **sit on it**. Sofas connect to their neighbours automatically — place several in a row and they form one continuous couch with arms only on the ends, and corner pieces fill in where two runs meet.
+
+**Cushions** — right-click a chair, bench or sofa with a cushion and it lands on the seat.
+
+**Swings** (Garden Breeze) — these hang from the ceiling. Click the ceiling, or the floor below it, and the swing finds its place. It needs a ceiling within reach and **three free blocks** below it.
 
 ## Lighting
 
@@ -27,6 +33,8 @@ Right-click a sofa or chair to **sit on it**. Sofas connect to their neighbours 
 One item covers **both forms**: place it on the floor for the standing lamp, or against a wall for the wall-mounted version. String lights work the same way from walls or ceilings.
 
 **Wrap-around string lights** (Garden Breeze) — right-click a block, a log or a fence post and the lights wrap around it. Pendant lights, floor lamps and lanterns from the newer packs are always on.
+
+The Garden Breeze **white lantern** is one item with three shapes: floor, wall and ceiling.
 
 ## Sinks and water
 
@@ -41,6 +49,13 @@ Right-click a sink with a **water bucket** to fill it. Sinks hold **three levels
 **Trestle tables** — place them next to each other and the legs connect into one long table.
 
 **Tablecloths and runners** — right-click the **table itself** with the cloth. The cloth replaces the table in its own cell rather than sitting in the space above it, so you can still put dishes on top. Break the cloth and the table comes back unharmed.
+
+**Doilies and countertops** — right-click the **top of a block** and they lie on it without taking up the space above. Countertops also go on table legs, and a doily fits on top of a countertop or a tablecloth. **Sneak while placing** to put one in a space of its own, such as on the floor.
+
+- On drawers and cabinets, **sneak + right-click the top with empty hands** takes the topping off again. Anywhere else, break it.
+- Vanilla chests and furnaces can't wear one, so there it goes in the space above.
+
+**Low tables** — the mod's furniture and decorations rest right on the tabletop, even if the table is only half a block high.
 
 ## Beds
 
@@ -61,6 +76,8 @@ One potted-plant item gives you **three different forms** depending on where you
 Garden Breeze planters turn into **window boxes** on a wall, and its hanging pots go on **walls and ceilings**.
 
 Flower hedges and gift bushes **drape over existing blocks**, including leaves, so you can dress up an existing hedge without rebuilding it.
+
+Garden Breeze's long vines hang down from the ceiling.
 
 ## Village shop signs
 

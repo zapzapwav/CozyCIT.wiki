@@ -2,12 +2,11 @@
 
 ## 1. The mod
 
-Minecraft **1.21.1**, on either loader:
+Pick the file for your Minecraft version and loader:
 
 - **NeoForge** — `CozyCIT-neoforge-1.21.1-<version>.jar` into `mods`
 - **Fabric** — `CozyCIT-fabric-1.21.1-<version>.jar` into `mods`, **plus [Fabric API](https://modrinth.com/mod/fabric-api)**
-
-Forge is not supported.
+- **Forge**, Minecraft **1.20.1** only — `CozyCIT-forge-1.20.1-<version>.jar` into `mods`
 
 ## 2. The packs
 

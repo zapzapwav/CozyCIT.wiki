@@ -83,7 +83,7 @@ A flood of server-log errors like `Couldn't parse element mizunodeco:blocks/...`
 Check the crash report for the first `Caused by` line.
 
 - **Fabric**: `fabric-api` missing — install [Fabric API](https://modrinth.com/mod/fabric-api).
-- **Forge**: not supported. Use NeoForge or Fabric.
+- **Forge**: only Minecraft 1.20.1 is supported. On 1.21.1, use NeoForge or Fabric.
 - Anything else: please [open an issue](https://github.com/zapzapwav/CozyCIT/issues) with the crash report and `latest.log` attached.
 
 ## Furniture disappeared from an existing world
@@ -91,6 +91,10 @@ Check the crash report for the first `Caused by` line.
 Blocks only exist while the pack that defines them is installed. Remove a pack and its furniture is gone from your world, and the game reports unknown block entries when loading it. **Put the pack back** and the furniture returns — nothing is lost as long as you don't play on and save the world without it.
 
 For the same reason, keep your pack set stable in worlds you care about, and back up before removing a pack.
+
+## Something looks out of place after updating to 1.4.1
+
+Swings now hang from the ceiling, so one you placed in 1.4.0 can sit a little off. Break it and place it again. Everything else carries over, including the wall and ceiling lanterns that are now one item.
 
 ## Reporting a bug
 
