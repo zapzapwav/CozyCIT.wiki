@@ -8,7 +8,7 @@ CIT furniture packs become real, interactive blocks — no OptiFine, no anvil re
 
 1. Install the mod: NeoForge or Fabric (+ Fabric API) for Minecraft 1.21.1, Forge for 1.20.1.
 2. Put **both** Mizuno packs — the CIT pack *and* the regular resource pack — into `.minecraft/resourcepacks` as `.zip` files. You do **not** need to enable them in the pack menu.
-3. Start the game. The furniture appears in the **Cozy CIT** creative tab, and in survival on the **stonecutter**.
+3. Start the game. The furniture appears in the **Cozy CIT** creative tab, and in survival at the **furniture workbench**. See **[[Furniture Guide]]** for its recipe.
 
 Adding a pack while the game is running does nothing — the mod reads packs once at startup, so restart after adding one.
 

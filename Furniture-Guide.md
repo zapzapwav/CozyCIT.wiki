@@ -4,15 +4,32 @@ Most of this furniture does something. This page covers the interactions that ar
 
 ## Getting the furniture
 
-**Creative** — everything lives in one **Cozy CIT** tab. The buttons down the left side filter it by pack, so you aren't scrolling through two thousand items to find a chair.
+**Creative** — everything lives in one **Cozy CIT** tab. The tabs down the left side show each pack's cover and filter by pack, so you aren't scrolling through three thousand items to find a chair. The mouse wheel moves through them.
 
-**Survival** — use a **stonecutter**. Each piece is cut from the vanilla block it's made of: put oak planks in a stonecutter for the oak furniture, iron blocks for the fridges and appliances, glass bottles for the mirrors, and so on. That means furniture costs one block each and no crafting table recipes to memorise.
+**Survival** — use the **furniture workbench**. Every piece costs one **Furniture Parts**, whatever it is.
+
+| Make this | At a crafting table |
+|---|---|
+| **Furniture Parts** (8) | 4 planks + 1 iron nugget, in any order. Mixed planks are fine |
+| **Furniture Workbench** | 2 wool in the top row, 4 planks in the two rows below |
+
+1. Place the workbench and right-click it.
+2. Choose a pack on the left, or type a furniture or pack name in the search box.
+3. Click a piece, then press **Make** or **Make 8**.
+
+The parts can stay in your inventory; you don't have to put them in a slot.
+
+**Stonecutter** — this still works too. Each piece is cut from the vanilla block it's made of: oak planks for the oak furniture, iron blocks for the fridges and appliances, glass bottles for the mirrors, and so on.
+
+**JEI and EMI** show both ways to make a piece. Type `@cozy` to list everything from this mod.
 
 ## Storage
 
 Drawers, cabinets, cupboards, wardrobes and fridges open a **27-slot inventory** — same size as a chest. Right-click with an empty hand.
 
 **Handle direction** — wall cupboards and drawers decide which side the handle sits on from **where on the block you click**. Click the left half and you get a left-hand handle. Place two side by side, clicking outward on each, and you get a matched double-door pair instead of two identical doors.
+
+**Doors and drawers on the front of a counter** — these are thin, so they leave the space in front of them free. You can put doors on both sides of an inside corner, or a chair or table right in front of a drawer. Click the **other wall** or the **floor** to place something there; a click on the door itself opens it. A door that shares its space hangs on the wall like an item frame: **hit it three times** to take it down, and what was inside drops out.
 
 **Stacking half-drawers** (Heritage) — place one and you get the upper drawer. Right-click it with **another copy of the same item** and the lower drawer stacks into the *same block space*, exactly like slabs. Breaking a doubled drawer gives both items back. Both halves share one 27-slot inventory.
 
@@ -56,6 +73,8 @@ Right-click a sink with a **water bucket** to fill it. Sinks hold **three levels
 - Vanilla chests and furnaces can't wear one, so there it goes in the space above.
 
 **Low tables** — the mod's furniture and decorations rest right on the tabletop, even if the table is only half a block high.
+
+**Rugs and carpets** — furniture placed on one stands right on it.
 
 ## Beds
 

@@ -27,7 +27,7 @@ Other supported packs are optional — see **[[Supported Packs]]**.
 
 ## 3. Where the folder is
 
-Drop the `.zip` files (don't unzip them) into `resourcepacks`:
+Drop the `.zip` files into `resourcepacks`. No need to unzip them:
 
 | Launcher | Path |
 |---|---|
@@ -36,7 +36,7 @@ Drop the `.zip` files (don't unzip them) into `resourcepacks`:
 | Prism / MultiMC | Select the instance → *Folder* → `.minecraft/resourcepacks` |
 | Modrinth App | Instance → *Open folder* → `resourcepacks` |
 
-You do **not** need to activate the packs in the in-game pack menu. The mod reads them from the folder directly.
+You do **not** need to activate the packs in the in-game pack menu. The mod reads them from the folder directly, so it also doesn't matter if the menu marks a pack as made for another version or doesn't list it at all.
 
 ## 4. Restart
 
@@ -44,6 +44,8 @@ The mod scans for packs once, while the game is loading. **Adding a pack while t
 
 ## Checking it worked
 
-Open the creative inventory: there should be a **Cozy CIT** tab with pack buttons down its left side. In survival, put oak planks into a stonecutter and you should see furniture options.
+Open the creative inventory: there should be a **Cozy CIT** tab with a column of pack tabs on its left side. In survival, open a **furniture workbench** and the furniture is listed there.
+
+With **JEI** or **EMI**, type `@cozy` in the search box to see everything from this mod.
 
 If nothing appears, the game will tell you in chat when you join a world, and **[[Troubleshooting]]** covers the rest.

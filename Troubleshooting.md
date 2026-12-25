@@ -23,11 +23,15 @@ Almost always: **no supported pack is in the `resourcepacks` folder.** When you 
 Check, in order:
 
 1. The pack `.zip` files are in the folder that warning names — that's the one the game is actually using, which may not be the instance you were looking at.
-2. They are still `.zip` files. An unzipped folder is not read.
+2. Each pack is directly in that folder, not inside another folder. A `.zip` is best. An unzipped pack works too, as long as its `assets` folder is right inside.
 3. You **restarted the game** after adding them. Packs are scanned once at startup.
 4. The pack is one of the supported ones — see **[[Supported Packs]]**.
 
-Enabling the packs in the in-game pack menu is *not* required, so that isn't the problem.
+Enabling the packs in the in-game pack menu is *not* required, so that isn't the problem. The same goes for a pack that the menu marks as incompatible or doesn't list.
+
+## I can't find the furniture in JEI or EMI
+
+Type **`@cozy`** in the search box. That lists everything from this mod. If nothing comes up, the packs weren't found: see the section above.
 
 ## The mod sees my pack but ignores it
 
@@ -92,9 +96,9 @@ Blocks only exist while the pack that defines them is installed. Remove a pack a
 
 For the same reason, keep your pack set stable in worlds you care about, and back up before removing a pack.
 
-## Something looks out of place after updating to 1.4.1
+## Something looks out of place after updating
 
-Swings now hang from the ceiling, so one you placed in 1.4.0 can sit a little off. Break it and place it again. Everything else carries over, including the wall and ceiling lanterns that are now one item.
+**From 1.4.0:** swings now hang from the ceiling, so one you placed in 1.4.0 can sit a little off. Break it and place it again. Everything else carries over, including the wall and ceiling lanterns that are now one item.
 
 ## Reporting a bug
 

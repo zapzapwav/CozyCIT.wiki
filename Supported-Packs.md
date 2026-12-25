@@ -1,6 +1,6 @@
 # Supported Packs
 
-This is **not** a universal CIT loader. Each pack is analysed and tuned by hand — placement, collision, interactions — so support is per-pack. Install any subset; each gets its own button in the creative tab, and packs you don't have simply don't appear.
+This is **not** a universal CIT loader. Each pack is analysed and tuned by hand — placement, collision, interactions — so support is per-pack. Install any subset; each gets its own tab with its cover beside the creative menu, and packs you don't have simply don't appear.
 
 Always download from the official pages below. Re-upload sites host outdated and modified copies, and the authors see nothing from them.
 
@@ -33,6 +33,6 @@ Open a [pack support request](https://github.com/zapzapwav/CozyCIT/issues/new/ch
 
 ## For pack authors
 
-This mod includes none of your art. It reads the copy each player downloaded themselves and converts it in memory on their machine, every time the game starts; nothing is redistributed and the mod ships zero textures and zero models. You can verify this in the [source](https://github.com/zapzapwav/CozyCIT).
+This mod includes none of your art. It reads the copy each player downloaded themselves and converts it in memory on their machine, every time the game starts; nothing is redistributed and the mod ships none of your textures or models. The only models inside it are its own furniture workbench and Furniture Parts, which use vanilla textures. You can verify this in the [source](https://github.com/zapzapwav/CozyCIT).
 
 If you'd rather your pack weren't supported, [open an issue](https://github.com/zapzapwav/CozyCIT/issues) or contact the mod author and support will be removed.
